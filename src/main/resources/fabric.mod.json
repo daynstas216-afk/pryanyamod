@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "pryanyamod",
+  "version": "${version}",
+  "name": "PryanyaMod",
+  "description": "Fabric mod for Minecraft 1.21.4 with Right Shift GUI, Fullbright, AutoSprint, and HUD.",
+  "authors": ["daynstas216-afk"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.pryanya.mod.PryanyaMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
